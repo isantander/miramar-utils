@@ -1,0 +1,933 @@
+{
+	"info": {
+		"_postman_id": "01de9d7b-d101-4943-b1b5-78a0bc482da6",
+		"name": "TP 2 UTN",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "4002743"
+	},
+	"item": [
+		{
+			"name": "MS Productos y Servicios",
+			"item": [
+				{
+					"name": "Servicios",
+					"item": [
+						{
+							"name": "API Tradicional",
+							"item": [
+								{
+									"name": "GET Servicios",
+									"request": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "x-api-key",
+												"value": "{{api_key_productos}}",
+												"type": "text"
+											},
+											{
+												"key": "",
+												"value": "",
+												"type": "text"
+											}
+										],
+										"url": {
+											"raw": "{{base_url}}/api/productos/servicios",
+											"host": [
+												"{{base_url}}"
+											],
+											"path": [
+												"api",
+												"productos",
+												"servicios"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "GET Servicio",
+									"request": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "x-api-key",
+												"value": "{{api_key_productos}}",
+												"type": "text"
+											}
+										],
+										"url": {
+											"raw": "{{base_url}}/api/productos/servicios/18",
+											"host": [
+												"{{base_url}}"
+											],
+											"path": [
+												"api",
+												"productos",
+												"servicios",
+												"18"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "POST Servicio",
+									"request": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											},
+											{
+												"key": "x-api-key",
+												"value": "{{api_key_productos}}",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n    \"codigo\": \"SRV-0019\",\n    \"nombre\": \"Excursión al Chapelco Grande con Grande con guía habilitado\",\n    \"descripcion\": \"Desde el hotel hasta la base del cerro en 4x4, luego 4 horas de caminita hasta la cumbre. Incluye almuerzo y seguro\",\n    \"destino\": \"Neuquen\", \n    \"fecha\": \"2025-05-15\",\n    \"costo\": 120200.00\n}\n",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{base_url}}/api/productos/servicios",
+											"host": [
+												"{{base_url}}"
+											],
+											"path": [
+												"api",
+												"productos",
+												"servicios"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "PUT Servicio",
+									"request": {
+										"method": "PUT",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											},
+											{
+												"key": "x-api-key",
+												"value": "{{api_key_productos}}",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n    \"id\":1,\n    \"codigo\": \"SRV-3003\",\n    \"nombre\": \"Tour Mendoza en Invierno\",\n    \"descripcion\": \"Visita a Bodegas y Restaurantes\",\n    \"destino\": \"Mendoza\", \n    \"fecha\": \"2025-11-15\",\n    \"costo\": 1800.00\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{base_url}}/api/productos/servicios/1",
+											"host": [
+												"{{base_url}}"
+											],
+											"path": [
+												"api",
+												"productos",
+												"servicios",
+												"1"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "DELETE Servicio",
+									"request": {
+										"method": "DELETE",
+										"header": [
+											{
+												"key": "x-api-key",
+												"value": "{{api_key_productos}}",
+												"type": "text"
+											}
+										],
+										"url": {
+											"raw": "{{base_url}}/api/productos/servicios/1",
+											"host": [
+												"{{base_url}}"
+											],
+											"path": [
+												"api",
+												"productos",
+												"servicios",
+												"1"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						},
+						{
+							"name": "Arq Hexagonal",
+							"item": [
+								{
+									"name": "GET Servicios",
+									"request": {
+										"auth": {
+											"type": "noauth"
+										},
+										"method": "GET",
+										"header": [
+											{
+												"key": "x-api-key",
+												"value": "{{api_key_productos}}",
+												"type": "text"
+											}
+										],
+										"url": {
+											"raw": "{{base_url}}/api/productos/v2/servicios",
+											"host": [
+												"{{base_url}}"
+											],
+											"path": [
+												"api",
+												"productos",
+												"v2",
+												"servicios"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "GET Servicio",
+									"request": {
+										"auth": {
+											"type": "noauth"
+										},
+										"method": "GET",
+										"header": [
+											{
+												"key": "x-api-key",
+												"value": "{{api_key_productos}}",
+												"type": "text"
+											}
+										],
+										"url": {
+											"raw": "{{base_url}}/api/productos/v2/servicios/3",
+											"host": [
+												"{{base_url}}"
+											],
+											"path": [
+												"api",
+												"productos",
+												"v2",
+												"servicios",
+												"3"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "POST Servicio",
+									"request": {
+										"auth": {
+											"type": "noauth"
+										},
+										"method": "POST",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											},
+											{
+												"key": "x-api-key",
+												"value": "{{api_key_productos}}",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n    \"codigo\": \"SRV-0015\",\n    \"nombre\": \"Tour Calafate en Invierno\",\n    \"descripcion\": \"Visita a Restaurantes y exucursiones al Glaciar perito moreno\",\n    \"destino\": \"santa cruz\", \n    \"fecha\": \"2025-11-15\",\n    \"costo\": 3200.00\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{base_url}}/api/productos/v2/servicios",
+											"host": [
+												"{{base_url}}"
+											],
+											"path": [
+												"api",
+												"productos",
+												"v2",
+												"servicios"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "PUT Servicio",
+									"request": {
+										"auth": {
+											"type": "noauth"
+										},
+										"method": "PUT",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "application/json",
+												"type": "text"
+											},
+											{
+												"key": "x-api-key",
+												"value": "{{api_key_productos}}",
+												"type": "text"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n    \"id\": 2,\n    \"codigo\": \"TRA-SMA01\",\n    \"nombre\": \"Traslado Aeropuerto San Martín de los Andes\",\n    \"descripcion\": \"Traslado ejecutivo desde Aeropuerto Aviador Carlos Campos hasta San Martín de los Andes. Servicio door-to-door con seguimiento en tiempo real.\",\n    \"destino\": \"San Martín de los Andes\",\n    \"fecha\": \"2025-04-20\",\n    \"costo\": 32000\n}",
+											"options": {
+												"raw": {
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{base_url}}/api/productos/v2/servicios/2",
+											"host": [
+												"{{base_url}}"
+											],
+											"path": [
+												"api",
+												"productos",
+												"v2",
+												"servicios",
+												"2"
+											]
+										}
+									},
+									"response": []
+								},
+								{
+									"name": "DELETE Servicio",
+									"request": {
+										"auth": {
+											"type": "noauth"
+										},
+										"method": "DELETE",
+										"header": [
+											{
+												"key": "x-api-key",
+												"value": "{{api_key_productos}}",
+												"type": "text"
+											}
+										],
+										"url": {
+											"raw": "{{base_url}}/api/productos/v2/servicios/2",
+											"host": [
+												"{{base_url}}"
+											],
+											"path": [
+												"api",
+												"productos",
+												"v2",
+												"servicios",
+												"2"
+											]
+										}
+									},
+									"response": []
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "Paquetes",
+					"item": [
+						{
+							"name": "GET Paquetes",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "x-api-key",
+										"value": "{{api_key_productos}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{base_url}}/api/productos/paquetes",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"productos",
+										"paquetes"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "GET Paquete",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "x-api-key",
+										"value": "{{api_key_productos}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{base_url}}/api/productos/paquetes/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"productos",
+										"paquetes",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "Post Paquete",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "x-api-key",
+										"value": "{{api_key_productos}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"servicios\" : [18,19,20]\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}/api/productos/paquetes",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"productos",
+										"paquetes"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "PUT Paquete",
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "x-api-key",
+										"value": "{{api_key_productos}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"servicios\" : [5,4]\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}/api/productos/paquetes/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"productos",
+										"paquetes",
+										"1"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "DELETE Paquete",
+							"request": {
+								"method": "DELETE",
+								"header": [
+									{
+										"key": "x-api-key",
+										"value": "{{api_key_productos}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{base_url}}/api/productos/paquetes/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"productos",
+										"paquetes",
+										"1"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "MS Ventas y Clientes",
+			"item": [
+				{
+					"name": "Clientes",
+					"item": [
+						{
+							"name": "GET Clientes",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "x-api-key",
+										"value": "{{api_key_ventas}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{base_url}}/api/clientes",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"clientes"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "GET Cliente",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "x-api-key",
+										"value": "{{api_key_ventas}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{base_url}}/api/clientes/15",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"clientes",
+										"15"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "POST Cliente",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "x-api-key",
+										"value": "{{api_key_ventas}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n    \"nombre\":\"Perico\",\n    \"apellido\":\"Perez\",\n    \"dni\":35123456,\n    \"email\":\"pericoperez@gmail.com\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}/api/clientes",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"clientes"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "PUT Cliente",
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "x-api-key",
+										"value": "{{api_key_ventas}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n            \"id\": 2,\n            \"nombre\": \"Carlos Eduardo Algo \",\n            \"apellido\": \"Mendoza López\",\n            \"dni\": 28934567,\n            \"email\": \"carlos.mendoza@hotmail.com\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}/api/clientes/2",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"clientes",
+										"2"
+									],
+									"query": [
+										{
+											"key": "ac",
+											"value": null,
+											"disabled": true
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "DELETE Cliente",
+							"request": {
+								"method": "DELETE",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "x-api-key",
+										"value": "{{api_key_ventas}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}/api/clientes/1",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"clientes",
+										"1"
+									],
+									"query": [
+										{
+											"key": "ac",
+											"value": null,
+											"disabled": true
+										}
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				},
+				{
+					"name": "Ventas",
+					"item": [
+						{
+							"name": "Estado conexión con el otro microservicio",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": ""
+								},
+								"url": {
+									"raw": "{{base_url}}/api/ventas/health",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"ventas",
+										"health"
+									],
+									"query": [
+										{
+											"key": "ac",
+											"value": null,
+											"disabled": true
+										}
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "GET Ventas",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "x-api-key",
+										"value": "{{api_key_ventas}}",
+										"type": "text"
+									}
+								],
+								"url": {
+									"raw": "{{base_url}}/api/ventas",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"ventas"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "GET Venta",
+							"protocolProfileBehavior": {
+								"disableBodyPruning": true
+							},
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "x-api-key",
+										"value": "{{api_key_ventas}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \n    \"id_cliente\": 2, \n    \"medio_pago\": \"Tarjeta de Crédito\", \n    \"items\": [ \n        { \"producto_id\": 2, \"tipo\": \"servicio\" }\n      ] \n}"
+								},
+								"url": {
+									"raw": "{{base_url}}/api/ventas/8",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"ventas",
+										"8"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "POST Venta",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "x-api-key",
+										"value": "{{api_key_ventas}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \n    \"id_cliente\": 15, \n    \"medio_pago\": \"Tarjeta de Crédito\", \n    \"items\": [ \n        { \"producto_id\": 3, \"tipo\": \"paquete\" }\n      ] ,\n      \"fecha\" : \"2025-08-07\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}/api/ventas",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"ventas"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "PUT Venta",
+							"request": {
+								"method": "PUT",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "x-api-key",
+										"value": "{{api_key_ventas}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \n    \"id_cliente\": 2, \n    \"medio_pago\": \"EFECTIVO\", \n    \"items\": [ \n        { \"producto_id\": 3, \"tipo\": \"servicio\" }\n      ] ,\n    \"fecha\" : \"2025-08-05\"\n}",
+									"options": {
+										"raw": {
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{base_url}}/api/ventas/5",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"ventas",
+										"5"
+									]
+								}
+							},
+							"response": []
+						},
+						{
+							"name": "DELETE Ventas",
+							"request": {
+								"method": "DELETE",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "application/json",
+										"type": "text"
+									},
+									{
+										"key": "x-api-key",
+										"value": "{{api_key_ventas}}",
+										"type": "text"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{ \n    \"id_cliente\": 5, \n    \"medio_pago\": \"EFECTIVO\", \n    \"items\": [ \n        { \"producto_id\": 2, \"tipo\": \"servicio\" }\n      ] \n}"
+								},
+								"url": {
+									"raw": "{{base_url}}/api/ventas/5",
+									"host": [
+										"{{base_url}}"
+									],
+									"path": [
+										"api",
+										"ventas",
+										"5"
+									]
+								}
+							},
+							"response": []
+						}
+					]
+				}
+			]
+		}
+	]
+}
